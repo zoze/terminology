@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مصطلحات تطوير المشاريع — دليل المصمم</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Tajawal', sans-serif;
+    background: #f0f4f8;
+    color: #1a202c;
+    padding: 30px 20px;
+  }
+
+  .container { max-width: 900px; margin: 0 auto; }
+
+  /* Header */
+  .header {
+    background: linear-gradient(135deg, #1e3a5f, #2d6a9f);
+    color: white;
+    border-radius: 16px;
+    padding: 40px;
+    text-align: center;
+    margin-bottom: 30px;
+    box-shadow: 0 8px 30px rgba(30,58,95,0.3);
+  }
+  .header h1 { font-size: 2rem; font-weight: 800; margin-bottom: 8px; }
+  .header p { font-size: 1rem; opacity: 0.85; }
+  .badge {
+    display: inline-block;
+    background: rgba(255,255,255,0.2);
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 20px;
+    padding: 4px 16px;
+    font-size: 0.85rem;
+    margin-top: 12px;
+  }
+
+  /* MVP Highlight */
+  .mvp-box {
+    background: linear-gradient(135deg, #ff6b35, #f7c59f);
+    border-radius: 14px;
+    padding: 28px 32px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 20px rgba(255,107,53,0.25);
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+  .mvp-icon { font-size: 3rem; }
+  .mvp-box h2 { color: white; font-size: 1.5rem; font-weight: 800; }
+  .mvp-box p { color: rgba(255,255,255,0.9); font-size: 0.95rem; margin-top: 4px; }
+  .mvp-tag {
+    background: white;
+    color: #ff6b35;
+    font-weight: 800;
+    font-size: 1.1rem;
+    padding: 6px 18px;
+    border-radius: 8px;
+    margin-top: 8px;
+    display: inline-block;
+  }
+
+  /* Section */
+  .section {
+    background: white;
+    border-radius: 14px;
+    margin-bottom: 24px;
+    overflow: hidden;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+  }
+  .section-header {
+    padding: 18px 24px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .section-header h2 { font-size: 1.1rem; font-weight: 700; color: white; }
+  .section-header .icon { font-size: 1.4rem; }
+
+  .s1 .section-header { background: #2563eb; }
+  .s2 .section-header { background: #7c3aed; }
+  .s3 .section-header { background: #059669; }
+  .s4 .section-header { background: #d97706; }
+  .s5 .section-header { background: #dc2626; }
+
+  /* Table */
+  table { width: 100%; border-collapse: collapse; }
+  th {
+    background: #f8fafc;
+    padding: 12px 24px;
+    text-align: right;
+    font-size: 0.8rem;
+    color: #64748b;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border-bottom: 1px solid #e2e8f0;
+  }
+  td {
+    padding: 14px 24px;
+    border-bottom: 1px solid #f1f5f9;
+    font-size: 0.95rem;
+    vertical-align: top;
+  }
+  tr:last-child td { border-bottom: none; }
+  tr:hover td { background: #f8fafc; }
+
+  .term {
+    font-weight: 700;
+    color: #1e3a5f;
+    font-size: 1rem;
+    white-space: nowrap;
+  }
+  .term-en {
+    font-size: 0.75rem;
+    color: #94a3b8;
+    font-weight: 400;
+    display: block;
+  }
+  .meaning { color: #374151; line-height: 1.6; }
+
+  /* Print */
+  @media print {
+    body { background: white; padding: 0; }
+    .header { box-shadow: none; }
+    .section { box-shadow: none; border: 1px solid #e2e8f0; }
+    .no-print { display: none; }
+  }
+
+  /* Print button */
+  .print-btn {
+    display: block;
+    text-align: center;
+    margin-bottom: 24px;
+  }
+  .print-btn button {
+    background: #1e3a5f;
+    color: white;
+    border: none;
+    padding: 12px 32px;
+    border-radius: 10px;
+    font-family: 'Tajawal', sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(30,58,95,0.3);
+    transition: transform 0.2s;
+  }
+  .print-btn button:hover { transform: translateY(-2px); }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <!-- Print Button -->
+  <div class="print-btn no-print">
+    <button onclick="window.print()">🖨️ طباعة / حفظ PDF</button>
+  </div>
+
+  <!-- Header -->
+  <div class="header">
+    <div style="font-size:2.5rem;margin-bottom:10px">📱💻</div>
+    <h1>مصطلحات تطوير المشاريع الرقمية</h1>
+    <p>دليل شامل لمصمم Web App & Mobile App</p>
+    <div class="badge">SaaS · Web · Mobile · UX/UI</div>
+  </div>
+
+  <!-- MVP -->
+  <div class="mvp-box">
+    <div class="mvp-icon">🚀</div>
+    <div>
+      <h2>النسخة الأولية للمشروع</h2>
+      <div class="mvp-tag">MVP — Minimum Viable Product</div>
+      <p>الحد الأدنى من المنتج القابل للتطبيق — النسخة الأبسط التي تحتوي فقط على المميزات الأساسية للاختبار والإطلاق</p>
+    </div>
+  </div>
+
+  <!-- Section 1: Planning -->
+  <div class="section s1">
+    <div class="section-header">
+      <span class="icon">📋</span>
+      <h2>مرحلة التخطيط</h2>
+    </div>
+    <table>
+      <tr><th>المصطلح</th><th>المعنى</th></tr>
+      <tr><td class="term">MVP<span class="term-en">Minimum Viable Product</span></td><td class="meaning">النسخة الأولية الأساسية للمشروع</td></tr>
+      <tr><td class="term">PRD<span class="term-en">Product Requirements Document</span></td><td class="meaning">وثيقة متطلبات المنتج — الوصف الكامل للمشروع</td></tr>
+      <tr><td class="term">User Story<span class="term-en">قصة المستخدم</span></td><td class="meaning">وصف ميزة من منظور المستخدم ("كمستخدم أريد أن...")</td></tr>
+      <tr><td class="term">Backlog<span class="term-en">قائمة الأعمال المتراكمة</span></td><td class="meaning">قائمة جميع المهام والميزات المطلوبة</td></tr>
+      <tr><td class="term">Roadmap<span class="term-en">خارطة الطريق</span></td><td class="meaning">الخطة الزمنية لتطوير المشروع ومراحله</td></tr>
+      <tr><td class="term">Scope<span class="term-en">نطاق المشروع</span></td><td class="meaning">تحديد ما يشمله المشروع وما لا يشمله</td></tr>
+      <tr><td class="term">Wireframe<span class="term-en">الهيكل الأولي</span></td><td class="meaning">رسم بسيط لتخطيط الصفحات بدون تصميم</td></tr>
+      <tr><td class="term">Prototype<span class="term-en">النموذج الأولي</span></td><td class="meaning">نموذج تفاعلي قابل للاختبار قبل التطوير</td></tr>
+    </table>
+  </div>
+
+  <!-- Section 2: Design -->
+  <div class="section s2">
+    <div class="section-header">
+      <span class="icon">🎨</span>
+      <h2>مرحلة التصميم</h2>
+    </div>
+    <table>
+      <tr><th>المصطلح</th><th>المعنى</th></tr>
+      <tr><td class="term">UI<span class="term-en">User Interface</span></td><td class="meaning">واجهة المستخدم — الشكل البصري للتطبيق</td></tr>
+      <tr><td class="term">UX<span class="term-en">User Experience</span></td><td class="meaning">تجربة المستخدم — سهولة وسلاسة الاستخدام</td></tr>
+      <tr><td class="term">Design System<span class="term-en">نظام التصميم</span></td><td class="meaning">مكتبة موحدة للألوان والخطوط والمكونات</td></tr>
+      <tr><td class="term">Component<span class="term-en">المكوّن</span></td><td class="meaning">عنصر تصميمي قابل لإعادة الاستخدام (زر، بطاقة...)</td></tr>
+      <tr><td class="term">Responsive<span class="term-en">التصميم المتجاوب</span></td><td class="meaning">تكيّف التصميم مع أحجام الشاشات المختلفة</td></tr>
+      <tr><td class="term">Breakpoint<span class="term-en">نقطة التحول</span></td><td class="meaning">العرض الذي يتغير عنده التصميم (موبايل/تابلت/ديسكتوب)</td></tr>
+      <tr><td class="term">Handoff<span class="term-en">التسليم</span></td><td class="meaning">تسليم ملفات التصميم للمطور مع التعليمات</td></tr>
+    </table>
+  </div>
+
+  <!-- Section 3: Development -->
+  <div class="section s3">
+    <div class="section-header">
+      <span class="icon">⚙️</span>
+      <h2>مرحلة التطوير</h2>
+    </div>
+    <table>
+      <tr><th>المصطلح</th><th>المعنى</th></tr>
+      <tr><td class="term">Frontend<span class="term-en">الواجهة الأمامية</span></td><td class="meaning">الجزء الظاهر للمستخدم (HTML, CSS, JS)</td></tr>
+      <tr><td class="term">Backend<span class="term-en">الخلفية</span></td><td class="meaning">السيرفر وقاعدة البيانات والمنطق البرمجي</td></tr>
+      <tr><td class="term">API<span class="term-en">Application Programming Interface</span></td><td class="meaning">جسر التواصل بين الفرونت والباك إند</td></tr>
+      <tr><td class="term">Database<span class="term-en">قاعدة البيانات</span></td><td class="meaning">مكان تخزين بيانات التطبيق</td></tr>
+      <tr><td class="term">Authentication<span class="term-en">المصادقة</span></td><td class="meaning">نظام تسجيل الدخول والتحقق من الهوية</td></tr>
+      <tr><td class="term">Sprint<span class="term-en">الدورة التطويرية</span></td><td class="meaning">فترة عمل قصيرة (1-2 أسبوع) لإنجاز مهام محددة</td></tr>
+      <tr><td class="term">Deploy<span class="term-en">النشر</span></td><td class="meaning">رفع المشروع على السيرفر وإتاحته للمستخدمين</td></tr>
+      <tr><td class="term">Git / Version Control<span class="term-en">التحكم بالإصدارات</span></td><td class="meaning">نظام تتبع تغييرات الكود والعمل الجماعي</td></tr>
+    </table>
+  </div>
+
+  <!-- Section 4: SaaS -->
+  <div class="section s4">
+    <div class="section-header">
+      <span class="icon">☁️</span>
+      <h2>خاص بـ SaaS</h2>
+    </div>
+    <table>
+      <tr><th>المصطلح</th><th>المعنى</th></tr>
+      <tr><td class="term">Subscription<span class="term-en">الاشتراك</span></td><td class="meaning">نموذج دفع دوري (شهري أو سنوي) مقابل الخدمة</td></tr>
+      <tr><td class="term">Multi-tenancy<span class="term-en">تعدد المستأجرين</span></td><td class="meaning">خدمة عدة عملاء من نفس النظام بشكل معزول</td></tr>
+      <tr><td class="term">Onboarding<span class="term-en">الاستقبال</span></td><td class="meaning">تجربة استقبال وتأهيل المستخدم الجديد</td></tr>
+      <tr><td class="term">Churn<span class="term-en">الإلغاء</span></td><td class="meaning">معدل توقف العملاء عن الاشتراك</td></tr>
+      <tr><td class="term">MRR<span class="term-en">Monthly Recurring Revenue</span></td><td class="meaning">الإيراد الشهري المتكرر من الاشتراكات</td></tr>
+      <tr><td class="term">Freemium<span class="term-en">مجاني + مدفوع</span></td><td class="meaning">نموذج مجاني مع ميزات متقدمة مدفوعة</td></tr>
+      <tr><td class="term">Tier / Plan<span class="term-en">المستويات</span></td><td class="meaning">خطط الاشتراك المختلفة (Basic, Pro, Enterprise)</td></tr>
+    </table>
+  </div>
+
+  <!-- Section 5: Launch -->
+  <div class="section s5">
+    <div class="section-header">
+      <span class="icon">📊</span>
+      <h2>مرحلة الإطلاق والتحليل</h2>
+    </div>
+    <table>
+      <tr><th>المصطلح</th><th>المعنى</th></tr>
+      <tr><td class="term">Beta Testing<span class="term-en">الاختبار التجريبي</span></td><td class="meaning">اختبار النسخة الأولى مع مجموعة محددة من المستخدمين</td></tr>
+      <tr><td class="term">A/B Testing<span class="term-en">اختبار المقارنة</span></td><td class="meaning">مقارنة نسختين من ميزة لمعرفة الأفضل أداءً</td></tr>
+      <tr><td class="term">KPI<span class="term-en">Key Performance Indicators</span></td><td class="meaning">مؤشرات الأداء الرئيسية لقياس نجاح المشروع</td></tr>
+      <tr><td class="term">Analytics<span class="term-en">التحليلات</span></td><td class="meaning">تتبع وتحليل بيانات سلوك المستخدمين</td></tr>
+      <tr><td class="term">Conversion Rate<span class="term-en">معدل التحويل</span></td><td class="meaning">نسبة تحول الزوار إلى مستخدمين أو مشتركين فعليين</td></tr>
+      <tr><td class="term">DAU / MAU<span class="term-en">المستخدمون النشطون</span></td><td class="meaning">عدد المستخدمين النشطين يومياً / شهرياً</td></tr>
+    </table>
+  </div>
+
+  <!-- Footer -->
+  <div style="text-align:center; color:#94a3b8; font-size:0.85rem; padding: 20px 0 10px;">
+    دليل المصطلحات — Web App & Mobile App & SaaS
+  </div>
+
+</div>
+</body>
+</html>
